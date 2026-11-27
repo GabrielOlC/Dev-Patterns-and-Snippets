@@ -113,3 +113,19 @@ Validates CNPJ (including the alphanumeric format, per SERPRO), CPF, RG, Brazili
 ### [cm_municipalities](.Snippets/Python/cm_municipalities.py)
 
 Fetches Brazil's 27 UFs and every municipality of each from the IBGE API, checked before anything is returned; run directly, it writes the per-UF data files `cm_localities` loads. Standard library only.
+
+---
+
+## Batch (Windows)
+
+### [AutoStartNPM](.Snippets/Batch/AutoStartNPM.bat)
+
+Starts a Node project's dev script with a double-click, installing the dependencies on the first run, and opens the browser once the server answers.
+
+### [AutoStartNPX](.Snippets/Batch/AutoStartNPX.bat)
+
+Starts a Cloudflare Worker (pages + /api) with a double-click through `npx wrangler dev`, with nothing installed in the project, and opens the browser once the server answers.
+
+### [AutoStartPython](.Snippets/Batch/AutoStartPython.bat)
+
+Serves a project's static folder with a double-click through Python's built-in `http.server`, and opens the browser once the server answers.

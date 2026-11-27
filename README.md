@@ -16,6 +16,8 @@ It is important to note that this is a Living Doc: standards and naming conventi
 
 Services that prove useful beyond one project live in `/.Snippets`, each opening with the header from `/Templates`. `service-catalog.md` lists every one of them in a line, so it's quick to check what already exists before writing something new.
 
+A new project also starts from two ready-made files, both copied to its root: a `.gitignore` from `/Gitignore` (renamed `.gitignore`), and a launcher from `/.Snippets/Batch`, which starts a local server with a double-click (Python, npm or npx).
+
 ## 📂 Repository Structure
 
 ```markup-templating
@@ -24,15 +26,20 @@ Services that prove useful beyond one project live in `/.Snippets`, each opening
 ├── service-catalog.md             # One line per service in the toolkit
 │
 ├── /Standards
-│   ├── Naming_Conventions.md      # Tokens and casing (sys_, bv_, fn, tb_, wf_/cm_ files...)
+│   ├── READme.md                  # Naming conventions: tokens and casing (sys_, bv_, fn, tb_, wf_/cm_ files...)
 │   └── Architecture_Principles.md # Layers, reuse, data integrity, error handling, documentation
 │
 ├── /.Snippets                     # The toolkit: reusable services
 │   ├── /VBA                       # Reusable modules (Table select/resizing, Regex to RGB...)
 │   ├── /PowerQuery_M              # Data cleaning functions (Unzip, Parse XML...)
 │   ├── /Excel                     # Advanced formula logic (lmdNotEmptyOrZero...)
-│   └── /Python                    # Utility scripts (Scrapers, Parsers...)
+│   ├── /JavaScript                # Browser services (masks, validators, CEP lookup...)
+│   ├── /Python                    # Utility scripts (Scrapers, Parsers...)
+│   └── /Batch                     # Double-click launchers for a local server (Python, npm, npx)
+│
+├── /Gitignore                     # .gitignore files a new project copies (Generic.gitignore...)
 │
 └── /Templates
+    ├── File Structure.md          # The tree used to draw a project's layout
     └── In code Snippets.md        # The header every service file opens with
 ```
