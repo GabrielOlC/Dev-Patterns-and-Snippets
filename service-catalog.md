@@ -114,6 +114,10 @@ Validates CNPJ (including the alphanumeric format, per SERPRO), CPF, RG, Brazili
 
 Fetches Brazil's 27 UFs and every municipality of each from the IBGE API, checked before anything is returned; run directly, it writes the per-UF data files `cm_localities` loads. Standard library only.
 
+### [cm_excel_picker](.Snippets/Python/cm_excel_picker.py)
+
+Returns the values of one column of an Excel file, using the file, sheet, table and column it is given and asking only for what is missing or not found (a file dialog, then numbered console menus); a table name alone finds its sheet.
+
 ---
 
 ## Batch (Windows)
@@ -129,3 +133,7 @@ Starts a Cloudflare Worker (pages + /api) with a double-click through `npx wrang
 ### [AutoStartPython](.Snippets/Batch/AutoStartPython.bat)
 
 Serves a project's static folder with a double-click through Python's built-in `http.server`, and opens the browser once the server answers.
+
+### [AutoStartPythonScript](.Snippets/Batch/AutoStartPythonScript.bat)
+
+Runs a project's Python script with a double-click inside its own `.venv`, creating it through uv (installing uv, and Python if needed) and installing `requirements.txt` (plus an optional post-install command) on the first run; files dropped on it, and the fixed ones set in `cScriptArgs`, reach the script as arguments.
